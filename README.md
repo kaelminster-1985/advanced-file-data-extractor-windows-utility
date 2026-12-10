@@ -1,0 +1,1 @@
+# advanced-file-data-extractor-windows-utility
